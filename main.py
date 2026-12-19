@@ -10,7 +10,7 @@ Top: pear accord/fragrance oil 0.6 g, pink pepper essential oil 0.2 g.
 Add perfumer's alcohol 24.6 g last. Total 30.0 g.
 Steps: 1) Tare bottle; add base, heart, then top; swirl 30 seconds. 2) Add alcohol slowly, cap, shake gently 1 minute. Label name/date; flammable, keep from flame, eyes, children; never ingest.
 Macerate 3-4 weeks cool and dark, shaking daily in week 1, then twice weekly. Rest 2 days, filter through an unbleached coffee filter into the spray bottle, cure 1 more week.
-Patch test: one spray on inner forearm, wait 24 h; do not wear if redness/itching occurs. If coffee bites, next batch swap 0.2 g coffee for 0.2 g vanilla.
+Patch test: one spray on inner forearm, wait 24 h before wearing; do not wear if redness/itching occurs. If coffee bites, next batch swap 0.2 g coffee for 0.2 g vanilla.
 """
 
 

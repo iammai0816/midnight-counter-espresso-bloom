@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/iammai0816/midnight-counter-espresso-bloom/rank.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
 [![reward](https://make.fun/badge/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135/iammai0816/midnight-counter-espresso-bloom/reward.svg)](https://make.fun/bounty/u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-kitchen-perfumery-an-inspired-by-black-33f6d135)
 
-A beginner DIY perfume recipe inspired by the publicly known notes of Black Opium: a 30.0 g batch with grams per ingredient, mixing steps, maceration and curing time, and patch-test safety, in 957 characters.
+A beginner DIY perfume recipe inspired by the publicly known notes of Black Opium: a 30.0 g batch with grams per ingredient, mixing steps, maceration and curing time, and patch-test safety, in 972 characters.
 
 ## Run it
 
